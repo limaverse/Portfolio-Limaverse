@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://limaverse.github.io/Portfolio-Limaverse/sitemap.xml
